@@ -27,4 +27,4 @@ Model (f = parallel fraction, n = chip budget in base-core equivalents, r = big-
 Analytic model only: no hardware measurements, no power or synchronization terms, and alpha and the non-core share are exploration assumptions, not measured values.
 
 ## Declaration of generative AI use
-I used Claude  to plan the study,  I build the spreadsheet and Python scripts, run the calculations,. I read Hill and Marty (2008), skimmed their 2017 retrospective, and wrote the research question and hypotheses in my own words before the analysis. Results and reference details were cross-checked against an independent Python implementation and publisher or author pages. 
+I used Claude  to plan the study.  I build the spreadsheet and Python scripts, evaluated the calculations,. I read Hill and Marty (2008), skimmed their 2017 retrospective, and wrote the research question and hypotheses in my own words before the analysis. Results and reference details were cross-checked against an independent Python implementation and publisher or author pages. 
