@@ -24,7 +24,7 @@ Model (f = parallel fraction, n = chip budget in base-core equivalents, r = big-
 - Absolute speedups and best core sizes depend strongly on alpha (for n = 256, f = 0.975: best symmetric speedup 38.2 at alpha = 0.3 versus 81.1 at alpha = 0.7).
 
 ## Limitations
-Analytic model only: no hardware measurements, no power or synchronization terms, and alpha and the non-core share are exploration assumptions, not measured values.
+Analytic model only: no hardware measurements, no power or synchronization terms, and alpha and the non-core share are exploration assumptions,  are not measured values.
 
 ## Declaration of generative AI use
 I used Claude  to plan the study.  I build the spreadsheet and Python scripts, evaluated the calculations,. I read Hill and Marty (2008), skimmed their 2017 retrospective, and wrote the research question and hypotheses in my own words before the analysis. Results and reference details were cross-checked against an independent Python implementation and publisher or author pages. 
